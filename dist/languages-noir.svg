@@ -16,20 +16,20 @@
 </style>
 <rect x=".5" y=".5" width="839" height="189" fill="#0a0a09" stroke="#2a2925"/>
 <text class="eyebrow" x="32" y="44">02 / languages()</text>
-<rect class="seg" style="animation-delay:0ms" x="32.0" y="72" width="641.0" height="12" fill="#ffb224" fill-opacity="1"/><rect class="seg" style="animation-delay:60ms" x="676.0" y="72" width="63.8" height="12" fill="#ece7dd" fill-opacity="0.78"/><rect class="seg" style="animation-delay:120ms" x="742.8" y="72" width="22.8" height="12" fill="#ece7dd" fill-opacity="0.6"/><rect class="seg" style="animation-delay:180ms" x="768.6" y="72" width="10.9" height="12" fill="#ece7dd" fill-opacity="0.46"/><rect class="seg" style="animation-delay:240ms" x="782.5" y="72" width="7.3" height="12" fill="#ece7dd" fill-opacity="0.36"/><rect class="seg" style="animation-delay:300ms" x="792.8" y="72" width="7.0" height="12" fill="#ece7dd" fill-opacity="0.28"/><rect class="seg" style="animation-delay:360ms" x="802.8" y="72" width="5.2" height="12" fill="#ece7dd" fill-opacity="0.22"/><rect x="32" y="114" width="10" height="10" fill="#ffb224" fill-opacity="1"/>
+<rect class="seg" style="animation-delay:0ms" x="32.0" y="72" width="610.7" height="12" fill="#ffb224" fill-opacity="1"/><rect class="seg" style="animation-delay:60ms" x="645.7" y="72" width="96.6" height="12" fill="#ece7dd" fill-opacity="0.78"/><rect class="seg" style="animation-delay:120ms" x="745.3" y="72" width="21.7" height="12" fill="#ece7dd" fill-opacity="0.6"/><rect class="seg" style="animation-delay:180ms" x="770.1" y="72" width="10.4" height="12" fill="#ece7dd" fill-opacity="0.46"/><rect class="seg" style="animation-delay:240ms" x="783.4" y="72" width="7.0" height="12" fill="#ece7dd" fill-opacity="0.36"/><rect class="seg" style="animation-delay:300ms" x="793.4" y="72" width="6.7" height="12" fill="#ece7dd" fill-opacity="0.28"/><rect class="seg" style="animation-delay:360ms" x="803.1" y="72" width="4.9" height="12" fill="#ece7dd" fill-opacity="0.22"/><rect x="32" y="114" width="10" height="10" fill="#ffb224" fill-opacity="1"/>
 <text class="label" x="50" y="124">TypeScript</text>
-<text class="mono" x="202" y="124" text-anchor="end">84.6%</text><rect x="226" y="114" width="10" height="10" fill="#ece7dd" fill-opacity="0.78"/>
+<text class="mono" x="202" y="124" text-anchor="end">80.6%</text><rect x="226" y="114" width="10" height="10" fill="#ece7dd" fill-opacity="0.78"/>
 <text class="label" x="244" y="124">Python</text>
-<text class="mono" x="396" y="124" text-anchor="end">8.4%</text><rect x="420" y="114" width="10" height="10" fill="#ece7dd" fill-opacity="0.6"/>
+<text class="mono" x="396" y="124" text-anchor="end">12.7%</text><rect x="420" y="114" width="10" height="10" fill="#ece7dd" fill-opacity="0.6"/>
 <text class="label" x="438" y="124">Rust</text>
-<text class="mono" x="590" y="124" text-anchor="end">3.0%</text><rect x="614" y="114" width="10" height="10" fill="#ece7dd" fill-opacity="0.46"/>
+<text class="mono" x="590" y="124" text-anchor="end">2.9%</text><rect x="614" y="114" width="10" height="10" fill="#ece7dd" fill-opacity="0.46"/>
 <text class="label" x="632" y="124">CSS</text>
 <text class="mono" x="784" y="124" text-anchor="end">1.4%</text><rect x="32" y="148" width="10" height="10" fill="#ece7dd" fill-opacity="0.36"/>
 <text class="label" x="50" y="158">PowerShell</text>
-<text class="mono" x="202" y="158" text-anchor="end">1.0%</text><rect x="226" y="148" width="10" height="10" fill="#ece7dd" fill-opacity="0.28"/>
+<text class="mono" x="202" y="158" text-anchor="end">0.9%</text><rect x="226" y="148" width="10" height="10" fill="#ece7dd" fill-opacity="0.28"/>
 <text class="label" x="244" y="158">JavaScript</text>
 <text class="mono" x="396" y="158" text-anchor="end">0.9%</text><rect x="420" y="148" width="10" height="10" fill="#ece7dd" fill-opacity="0.22"/>
 <text class="label" x="438" y="158">Other</text>
-<text class="mono" x="590" y="158" text-anchor="end">0.7%</text>
+<text class="mono" x="590" y="158" text-anchor="end">0.6%</text>
 <rect class="pk" x="-2" y="-2" width="4" height="4" fill="#ece7dd"/><rect class="pk pk2" x="-1.5" y="-1.5" width="3" height="3" fill="#9a958b"/>
 </svg>
